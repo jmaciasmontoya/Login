@@ -1,0 +1,19 @@
+.idea/
+.gradle/
+local.properties
+*.iml
+*.hprof
+*.log
+
+# Build outputs
+build/
+app/build/
+
+# Generated
+**/generated/
+**/captures/
+.externalNativeBuild/
+
+# Keystores (no subir)
+*.jks
+*.keystore
